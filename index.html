@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Dasar jQuery</title>
+</head>
+
+<body>
+    <h1>Belajar jQuery</h1>
+    <ul>
+        <li class="sumut">Medan</li>
+        <li>Jakarta</li>
+        <li>Bandung</li>
+    </ul>
+
+    <script src="jquery-4.0.0.js"></script>
+    <script>
+        $(document).ready(function(){
+            console.log('jQuery sudah jalan')
+        // $('li').text('Indonesia');
+        $('.sumut').text('Sumatera Utara');
+        });
+    </script>
+</body>
+
+</html>
